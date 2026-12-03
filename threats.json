@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-02 09:57 UTC",
+  "lastUpdated": "2026-12-03 14:20 UTC",
   "items": [
     {
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a...",
-      "date": "2026-12-02",
-      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
-    },
-    {
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
       "source": "The Hacker News",
       "severity": "High",
-      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native...",
-      "date": "2026-12-02",
-      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing...",
+      "date": "2026-12-03",
+      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html"
     },
     {
-      "title": "Threat actors use AI-assisted framework to target Linux systems",
-      "source": "Microsoft Security Blog",
-      "severity": "Info",
-      "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework...",
-      "date": "2026-12-01",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
-    },
-    {
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "title": "Patches Take Weeks, Here's What to Do Until Then",
       "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older...",
-      "date": "2026-12-01",
-      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+      "severity": "High",
+      "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that\u2019s usually still weeks away, and exposure starts long before then. Today, that waiting time matters...",
+      "date": "2026-12-03",
+      "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
     },
     {
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
       "source": "The Hacker News",
       "severity": "Critical",
-      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published...",
-      "date": "2026-12-01",
-      "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw,...",
+      "date": "2026-12-03",
+      "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
     },
     {
-      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "source": "The Hacker News",
+      "severity": "High",
+      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model...",
+      "date": "2026-12-03",
+      "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+    },
+    {
+      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
       "source": "The Hacker News",
       "severity": "Medium",
-      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of...",
-      "date": "2026-12-01",
-      "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+      "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography...",
+      "date": "2026-12-03",
+      "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+    },
+    {
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "source": "The Hacker News",
+      "severity": "Critical",
+      "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build...",
+      "date": "2026-12-03",
+      "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
     }
   ]
 }
