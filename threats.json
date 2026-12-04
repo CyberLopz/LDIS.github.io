@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-03 14:20 UTC",
+  "lastUpdated": "2026-12-04 12:31 UTC",
   "items": [
     {
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing...",
-      "date": "2026-12-03",
-      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html"
-    },
-    {
-      "title": "Patches Take Weeks, Here's What to Do Until Then",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that\u2019s usually still weeks away, and exposure starts long before then. Today, that waiting time matters...",
-      "date": "2026-12-03",
-      "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
-    },
-    {
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "source": "The Hacker News",
-      "severity": "Critical",
-      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw,...",
-      "date": "2026-12-03",
-      "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
-    },
-    {
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model...",
-      "date": "2026-12-03",
-      "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
-    },
-    {
-      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
       "source": "The Hacker News",
       "severity": "Medium",
-      "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography...",
-      "date": "2026-12-03",
-      "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over...",
+      "date": "2026-12-04",
+      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
     },
     {
-      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and...",
+      "date": "2026-12-04",
+      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+    },
+    {
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration...",
+      "date": "2026-12-04",
+      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web,...",
+      "date": "2026-12-04",
+      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    },
+    {
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password,...",
+      "date": "2026-12-04",
+      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+    },
+    {
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
       "source": "The Hacker News",
       "severity": "Critical",
-      "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build...",
-      "date": "2026-12-03",
-      "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime...",
+      "date": "2026-12-04",
+      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
     }
   ]
 }
