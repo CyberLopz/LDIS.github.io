@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-04 12:31 UTC",
+  "lastUpdated": "2026-12-05 05:40 UTC",
   "items": [
+    {
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian...",
+      "date": "2026-12-04",
+      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+    },
     {
       "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
       "source": "The Hacker News",
@@ -40,14 +48,6 @@
       "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password,...",
       "date": "2026-12-04",
       "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
-    },
-    {
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "source": "The Hacker News",
-      "severity": "Critical",
-      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime...",
-      "date": "2026-12-04",
-      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
     }
   ]
 }
