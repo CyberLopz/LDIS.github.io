@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-05 05:40 UTC",
+  "lastUpdated": "2026-12-05 19:45 UTC",
   "items": [
     {
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
       "source": "The Hacker News",
       "severity": "Medium",
-      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian...",
-      "date": "2026-12-04",
-      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent...",
+      "date": "2026-12-05",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
     },
     {
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
       "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over...",
-      "date": "2026-12-04",
-      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
-    },
-    {
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and...",
-      "date": "2026-12-04",
-      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
-    },
-    {
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration...",
-      "date": "2026-12-04",
-      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
+      "severity": "Critical",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal...",
+      "date": "2026-12-05",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
     },
     {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
       "source": "The Hacker News",
       "severity": "Medium",
       "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web,...",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
     },
     {
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "title": "The State of Cybersecurity in the Age of AI",
       "source": "The Hacker News",
       "severity": "Medium",
-      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password,...",
-      "date": "2026-12-04",
-      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications,...",
+      "date": "2026-12-05",
+      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+    },
+    {
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "source": "The Hacker News",
+      "severity": "High",
+      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The...",
+      "date": "2026-12-05",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    },
+    {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new...",
+      "date": "2026-12-05",
+      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
     }
   ]
 }
