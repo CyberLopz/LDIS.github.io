@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-08 01:05 UTC",
+  "lastUpdated": "2026-12-08 22:57 UTC",
   "items": [
     {
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically...",
-      "date": "2026-12-07",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
-    },
-    {
-      "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a...",
-      "date": "2026-12-07",
-      "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
-    },
-    {
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated...",
-      "date": "2026-12-07",
-      "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
-    },
-    {
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "source": "The Hacker News",
-      "severity": "Critical",
-      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a...",
-      "date": "2026-12-07",
-      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
-    },
-    {
-      "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
       "source": "The Hacker News",
       "severity": "Medium",
-      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of...",
-      "date": "2026-12-07",
-      "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
+      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a...",
+      "date": "2026-12-08",
+      "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
     },
     {
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "title": "ClickFix campaign targets crypto users with AI coding agent",
+      "source": "Microsoft Security Blog",
+      "severity": "High",
+      "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal...",
+      "date": "2026-12-08",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    },
+    {
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
       "source": "The Hacker News",
       "severity": "Medium",
-      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse,...",
-      "date": "2026-12-07",
-      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
+      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an...",
+      "date": "2026-12-08",
+      "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+    },
+    {
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "source": "The Hacker News",
+      "severity": "High",
+      "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The...",
+      "date": "2026-12-08",
+      "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+    },
+    {
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "source": "The Hacker News",
+      "severity": "High",
+      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns...",
+      "date": "2026-12-08",
+      "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html"
+    },
+    {
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that...",
+      "date": "2026-12-08",
+      "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
     }
   ]
 }
