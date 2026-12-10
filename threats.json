@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-09 09:05 UTC",
+  "lastUpdated": "2026-12-10 02:09 UTC",
   "items": [
     {
-      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies...",
-      "date": "2026-12-09",
-      "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
-    },
-    {
-      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-      "source": "The Hacker News",
-      "severity": "Critical",
-      "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services...",
-      "date": "2026-12-09",
-      "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
-    },
-    {
-      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
       "source": "The Hacker News",
       "severity": "High",
-      "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release....",
+      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The...",
       "date": "2026-12-09",
-      "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+      "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
     },
     {
-      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers...",
+      "date": "2026-12-09",
+      "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+    },
+    {
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation...",
+      "date": "2026-12-09",
+      "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+    },
+    {
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine,...",
+      "date": "2026-12-09",
+      "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+    },
+    {
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay...",
+      "date": "2026-12-09",
+      "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html"
+    },
+    {
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
       "source": "The Hacker News",
       "severity": "Critical",
-      "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no...",
+      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability...",
       "date": "2026-12-09",
-      "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
-    },
-    {
-      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used...",
-      "date": "2026-12-09",
-      "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
-    },
-    {
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a...",
-      "date": "2026-12-08",
-      "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+      "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
     }
   ]
 }
