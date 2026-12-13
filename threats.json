@@ -1,6 +1,38 @@
 {
-  "lastUpdated": "2026-12-12 04:58 UTC",
+  "lastUpdated": "2026-12-13 03:44 UTC",
   "items": [
+    {
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts...",
+      "date": "2026-12-12",
+      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+    },
+    {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "source": "The Hacker News",
+      "severity": "High",
+      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP...",
+      "date": "2026-12-12",
+      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+    },
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "source": "The Hacker News",
+      "severity": "High",
+      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET,...",
+      "date": "2026-12-12",
+      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+    },
+    {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "source": "The Hacker News",
+      "severity": "High",
+      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory...",
+      "date": "2026-12-12",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+    },
     {
       "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
       "source": "Microsoft Security Blog",
@@ -16,38 +48,6 @@
       "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy...",
       "date": "2026-12-11",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
-    },
-    {
-      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-      "source": "Microsoft Security Blog",
-      "severity": "Critical",
-      "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect...",
-      "date": "2026-12-11",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
-    },
-    {
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected...",
-      "date": "2026-12-11",
-      "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
-    },
-    {
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site...",
-      "date": "2026-12-11",
-      "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
-    },
-    {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories,...",
-      "date": "2026-12-11",
-      "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
     }
   ]
 }
