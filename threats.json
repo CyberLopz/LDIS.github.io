@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-13 03:44 UTC",
+  "lastUpdated": "2026-12-14 03:03 UTC",
   "items": [
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "source": "The Hacker News",
+      "severity": "High",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The...",
+      "date": "2026-12-13",
+      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+    },
     {
       "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
       "source": "The Hacker News",
@@ -40,14 +48,6 @@
       "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals,...",
       "date": "2026-12-12",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
-    },
-    {
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "source": "The Hacker News",
-      "severity": "Critical",
-      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy...",
-      "date": "2026-12-11",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
     }
   ]
 }
