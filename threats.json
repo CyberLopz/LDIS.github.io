@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-14 03:03 UTC",
+  "lastUpdated": "2026-12-15 09:20 UTC",
   "items": [
     {
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
       "source": "The Hacker News",
       "severity": "High",
-      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The...",
-      "date": "2026-12-13",
-      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+      "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to...",
+      "date": "2026-12-14",
+      "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
     },
     {
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
+      "source": "The Hacker News",
+      "severity": "Critical",
+      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of...",
+      "date": "2026-12-14",
+      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+    },
+    {
+      "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+      "source": "The Hacker News",
+      "severity": "High",
+      "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin\u2019s own notice board to spread malicious code. A...",
+      "date": "2026-12-14",
+      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+    },
+    {
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "source": "The Hacker News",
+      "severity": "Critical",
+      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's...",
+      "date": "2026-12-14",
+      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html"
+    },
+    {
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
       "source": "The Hacker News",
       "severity": "Medium",
-      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts...",
-      "date": "2026-12-12",
-      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and...",
+      "date": "2026-12-14",
+      "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
     },
     {
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP...",
-      "date": "2026-12-12",
-      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
-    },
-    {
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET,...",
-      "date": "2026-12-12",
-      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
-    },
-    {
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory...",
-      "date": "2026-12-12",
-      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
-    },
-    {
-      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
       "source": "Microsoft Security Blog",
-      "severity": "Info",
-      "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals,...",
-      "date": "2026-12-12",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+      "severity": "High",
+      "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack...",
+      "date": "2026-12-14",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
     }
   ]
 }
