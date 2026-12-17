@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-17 04:19 UTC",
+  "lastUpdated": "2026-12-17 17:32 UTC",
   "items": [
     {
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from...",
-      "date": "2026-12-17",
-      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
-    },
-    {
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
       "source": "The Hacker News",
       "severity": "Critical",
-      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a...",
+      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module...",
       "date": "2026-12-17",
-      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+      "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
     },
     {
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
       "source": "The Hacker News",
       "severity": "Medium",
-      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in...",
-      "date": "2026-12-16",
-      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies...",
+      "date": "2026-12-17",
+      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
     },
     {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the...",
+      "date": "2026-12-17",
+      "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
+    },
+    {
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
       "source": "The Hacker News",
       "severity": "High",
-      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens,...",
-      "date": "2026-12-16",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app....",
+      "date": "2026-12-17",
+      "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
     },
     {
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
       "source": "The Hacker News",
       "severity": "Medium",
-      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender,...",
-      "date": "2026-12-16",
-      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
+      "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript...",
+      "date": "2026-12-17",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
     },
     {
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
       "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed...",
-      "date": "2026-12-16",
-      "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+      "severity": "High",
+      "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven\u2019t seen in thirty years in the industry. While this is a big area...",
+      "date": "2026-12-17",
+      "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
     }
   ]
 }
