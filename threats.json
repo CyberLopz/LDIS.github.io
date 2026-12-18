@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-18 03:39 UTC",
+  "lastUpdated": "2026-12-18 17:15 UTC",
   "items": [
     {
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "source": "The Hacker News",
       "severity": "Critical",
-      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit,...",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master...",
       "date": "2026-12-18",
-      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
     },
     {
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
       "source": "The Hacker News",
-      "severity": "Critical",
-      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers...",
+      "severity": "Medium",
+      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed...",
       "date": "2026-12-18",
-      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
     },
     {
-      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "title": "Accelerating the transition to stronger cryptography",
       "source": "Microsoft Security Blog",
-      "severity": "High",
-      "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference...",
-      "date": "2026-12-17",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
+      "severity": "Info",
+      "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography...",
+      "date": "2026-12-18",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
     },
     {
-      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-      "source": "The Hacker News",
-      "severity": "Critical",
-      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module...",
-      "date": "2026-12-17",
-      "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+      "title": "MDASH helps teams strengthen cryptography in source code",
+      "source": "Microsoft Security Blog",
+      "severity": "Info",
+      "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post...",
+      "date": "2026-12-18",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"
     },
     {
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies...",
-      "date": "2026-12-17",
-      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
-    },
-    {
-      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
       "source": "The Hacker News",
       "severity": "Medium",
-      "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the...",
-      "date": "2026-12-17",
-      "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
+      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The...",
+      "date": "2026-12-18",
+      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
+    },
+    {
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the...",
+      "date": "2026-12-18",
+      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
     }
   ]
 }
