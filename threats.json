@@ -1,6 +1,30 @@
 {
-  "lastUpdated": "2026-12-17 17:32 UTC",
+  "lastUpdated": "2026-12-18 03:39 UTC",
   "items": [
+    {
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "source": "The Hacker News",
+      "severity": "Critical",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit,...",
+      "date": "2026-12-18",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+    },
+    {
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "source": "The Hacker News",
+      "severity": "Critical",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers...",
+      "date": "2026-12-18",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+    },
+    {
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "source": "Microsoft Security Blog",
+      "severity": "High",
+      "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference...",
+      "date": "2026-12-17",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
+    },
     {
       "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
       "source": "The Hacker News",
@@ -24,30 +48,6 @@
       "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the...",
       "date": "2026-12-17",
       "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
-    },
-    {
-      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app....",
-      "date": "2026-12-17",
-      "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
-    },
-    {
-      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript...",
-      "date": "2026-12-17",
-      "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
-    },
-    {
-      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven\u2019t seen in thirty years in the industry. While this is a big area...",
-      "date": "2026-12-17",
-      "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
     }
   ]
 }
