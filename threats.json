@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-18 17:15 UTC",
+  "lastUpdated": "2026-12-19 03:34 UTC",
   "items": [
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based...",
+      "date": "2026-12-18",
+      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "source": "The Hacker News",
+      "severity": "Critical",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an...",
+      "date": "2026-12-18",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    },
     {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "source": "The Hacker News",
@@ -32,22 +48,6 @@
       "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post...",
       "date": "2026-12-18",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"
-    },
-    {
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The...",
-      "date": "2026-12-18",
-      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
-    },
-    {
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the...",
-      "date": "2026-12-18",
-      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
     }
   ]
 }
