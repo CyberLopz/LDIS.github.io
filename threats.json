@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-22 18:38 UTC",
+  "lastUpdated": "2026-12-23 04:28 UTC",
   "items": [
+    {
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "source": "Microsoft Security Blog",
+      "severity": "Critical",
+      "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending...",
+      "date": "2026-12-23",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/"
+    },
     {
       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
       "source": "The Hacker News",
@@ -40,14 +48,6 @@
       "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large...",
       "date": "2026-12-22",
       "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
-    },
-    {
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "source": "The Hacker News",
-      "severity": "Critical",
-      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The...",
-      "date": "2026-12-22",
-      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
     }
   ]
 }
