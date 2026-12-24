@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-23 18:33 UTC",
+  "lastUpdated": "2026-12-24 04:35 UTC",
   "items": [
+    {
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "source": "The Hacker News",
+      "severity": "High",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner...",
+      "date": "2026-12-24",
+      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+    },
+    {
+      "title": "Behind the prompts: What agentic attackers\u2019 own conversations reveal",
+      "source": "Microsoft Security Blog",
+      "severity": "Info",
+      "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the...",
+      "date": "2026-12-23",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+    },
     {
       "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
       "source": "The Hacker News",
@@ -32,22 +48,6 @@
       "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise...",
       "date": "2026-12-23",
       "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
-    },
-    {
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as...",
-      "date": "2026-12-23",
-      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
-    },
-    {
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that...",
-      "date": "2026-12-23",
-      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
     }
   ]
 }
