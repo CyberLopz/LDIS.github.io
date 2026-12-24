@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-24 04:35 UTC",
+  "lastUpdated": "2026-12-24 18:12 UTC",
   "items": [
     {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers....",
+      "date": "2026-12-24",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
+    {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans...",
+      "date": "2026-12-24",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    },
+    {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line...",
+      "date": "2026-12-24",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+    },
+    {
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model...",
+      "date": "2026-12-24",
+      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "source": "The Hacker News",
+      "severity": "Critical",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security...",
+      "date": "2026-12-24",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
       "source": "The Hacker News",
       "severity": "High",
-      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner...",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday....",
       "date": "2026-12-24",
-      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
-    },
-    {
-      "title": "Behind the prompts: What agentic attackers\u2019 own conversations reveal",
-      "source": "Microsoft Security Blog",
-      "severity": "Info",
-      "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the...",
-      "date": "2026-12-23",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
-    },
-    {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast...",
-      "date": "2026-12-23",
-      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "source": "The Hacker News",
-      "severity": "Critical",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most...",
-      "date": "2026-12-23",
-      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
-    },
-    {
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "source": "The Hacker News",
-      "severity": "Critical",
-      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana...",
-      "date": "2026-12-23",
-      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
-    },
-    {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise...",
-      "date": "2026-12-23",
-      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
     }
   ]
 }
