@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-24 18:12 UTC",
+  "lastUpdated": "2026-12-25 04:15 UTC",
   "items": [
     {
-      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers....",
+      "severity": "Critical",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it...",
       "date": "2026-12-24",
       "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
     },
