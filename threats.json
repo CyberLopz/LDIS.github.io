@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-26 04:13 UTC",
+  "lastUpdated": "2026-12-26 17:13 UTC",
   "items": [
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "source": "The Hacker News",
+      "severity": "High",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited...",
+      "date": "2026-12-26",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+    },
+    {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "Australian fashion retailer Supr\u00e9 has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that...",
+      "date": "2026-12-26",
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    },
     {
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
       "source": "The Hacker News",
@@ -32,22 +48,6 @@
       "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the...",
       "date": "2026-12-25",
       "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
-    },
-    {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting...",
-      "date": "2026-12-25",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
-    },
-    {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server...",
-      "date": "2026-12-25",
-      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
     }
   ]
 }
