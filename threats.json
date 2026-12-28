@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-28 04:20 UTC",
+  "lastUpdated": "2026-12-28 21:53 UTC",
   "items": [
     {
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
       "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned...",
+      "severity": "High",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a...",
       "date": "2026-12-28",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
     },
     {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI)...",
+      "date": "2026-12-28",
+      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
       "source": "The Hacker News",
       "severity": "High",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited...",
-      "date": "2026-12-26",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from...",
+      "date": "2026-12-28",
+      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
     },
     {
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
       "source": "The Hacker News",
       "severity": "Medium",
-      "summary": "Australian fashion retailer Supr\u00e9 has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that...",
-      "date": "2026-12-26",
-      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote...",
+      "date": "2026-12-28",
+      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
     },
     {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
       "source": "The Hacker News",
       "severity": "Medium",
-      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled...",
-      "date": "2026-12-26",
-      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic...",
+      "date": "2026-12-28",
+      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
     },
     {
-      "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack...",
-      "date": "2026-12-25",
-      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
-    },
-    {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "source": "The Hacker News",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA Advisories",
       "severity": "High",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash...",
-      "date": "2026-12-25",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code...",
+      "date": "2026-12-28",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
     }
   ]
 }
