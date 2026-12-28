@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-27 17:42 UTC",
+  "lastUpdated": "2026-12-28 04:20 UTC",
   "items": [
+    {
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned...",
+      "date": "2026-12-28",
+      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+    },
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "source": "The Hacker News",
@@ -40,14 +48,6 @@
       "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash...",
       "date": "2026-12-25",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
-    },
-    {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "source": "The Hacker News",
-      "severity": "Critical",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the...",
-      "date": "2026-12-25",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
     }
   ]
 }
