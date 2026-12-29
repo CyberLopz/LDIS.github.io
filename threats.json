@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-29 05:37 UTC",
+  "lastUpdated": "2026-12-29 19:30 UTC",
   "items": [
     {
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "source": "The Hacker News",
-      "severity": "Critical",
-      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform....",
-      "date": "2026-12-29",
-      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
-    },
-    {
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
       "source": "The Hacker News",
       "severity": "High",
-      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build...",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon...",
       "date": "2026-12-29",
-      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
     },
     {
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The...",
-      "date": "2026-12-29",
-      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
-    },
-    {
-      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
       "source": "The Hacker News",
       "severity": "Medium",
-      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the...",
+      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS...",
       "date": "2026-12-29",
-      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
     },
     {
-      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
       "source": "The Hacker News",
-      "severity": "High",
-      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again....",
+      "severity": "Medium",
+      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running...",
       "date": "2026-12-29",
-      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html"
+      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
     },
     {
-      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
       "source": "The Hacker News",
-      "severity": "High",
-      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials,...",
+      "severity": "Medium",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm,...",
       "date": "2026-12-29",
-      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+    },
+    {
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "source": "The Hacker News",
+      "severity": "Critical",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability,...",
+      "date": "2026-12-29",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+    },
+    {
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools....",
+      "date": "2026-12-29",
+      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
     }
   ]
 }
