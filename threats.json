@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-28 21:53 UTC",
+  "lastUpdated": "2026-12-29 05:37 UTC",
   "items": [
     {
-      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "source": "The Hacker News",
+      "severity": "Critical",
+      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform....",
+      "date": "2026-12-29",
+      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    },
+    {
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
       "source": "The Hacker News",
       "severity": "High",
-      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a...",
-      "date": "2026-12-28",
-      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
+      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build...",
+      "date": "2026-12-29",
+      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
     },
     {
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI)...",
-      "date": "2026-12-28",
-      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
-    },
-    {
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
       "source": "The Hacker News",
       "severity": "High",
-      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from...",
-      "date": "2026-12-28",
-      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The...",
+      "date": "2026-12-29",
+      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
     },
     {
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
       "source": "The Hacker News",
       "severity": "Medium",
-      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote...",
-      "date": "2026-12-28",
-      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the...",
+      "date": "2026-12-29",
+      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
     },
     {
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
       "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic...",
-      "date": "2026-12-28",
-      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA Advisories",
       "severity": "High",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code...",
-      "date": "2026-12-28",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again....",
+      "date": "2026-12-29",
+      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html"
+    },
+    {
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens",
+      "source": "The Hacker News",
+      "severity": "High",
+      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials,...",
+      "date": "2026-12-29",
+      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
     }
   ]
 }
