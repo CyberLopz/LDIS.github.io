@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-29 19:30 UTC",
+  "lastUpdated": "2026-12-30 04:38 UTC",
   "items": [
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "source": "The Hacker News",
+      "severity": "High",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last...",
+      "date": "2026-12-30",
+      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    },
     {
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
       "source": "The Hacker News",
@@ -40,14 +48,6 @@
       "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability,...",
       "date": "2026-12-29",
       "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
-    },
-    {
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools....",
-      "date": "2026-12-29",
-      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
     }
   ]
 }
