@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-31 04:43 UTC",
+  "lastUpdated": "2026-12-31 19:24 UTC",
   "items": [
     {
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new...",
-      "date": "2026-12-31",
-      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
-    },
-    {
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer...",
-      "date": "2026-12-31",
-      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
-    },
-    {
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity...",
-      "date": "2026-12-31",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
-    },
-    {
-      "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
-      "source": "Microsoft Security Blog",
-      "severity": "High",
-      "summary": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the...",
-      "date": "2026-12-30",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/"
-    },
-    {
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
       "source": "The Hacker News",
       "severity": "Critical",
-      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The...",
-      "date": "2026-12-30",
-      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to...",
+      "date": "2026-12-31",
+      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
     },
     {
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night...",
+      "date": "2026-12-31",
+      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and...",
+      "date": "2026-12-31",
+      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
       "source": "The Hacker News",
       "severity": "Critical",
-      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication....",
-      "date": "2026-12-30",
-      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to...",
+      "date": "2026-12-31",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "source": "The Hacker News",
+      "severity": "Medium",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech...",
+      "date": "2026-12-31",
+      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "source": "CISA Advisories",
+      "severity": "High",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA...",
+      "date": "2026-12-31",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
     }
   ]
 }
