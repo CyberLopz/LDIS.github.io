@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-31 19:24 UTC",
+  "lastUpdated": "2027-01-01 04:58 UTC",
   "items": [
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "source": "The Hacker News",
+      "severity": "Critical",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little...",
+      "date": "2027-01-01",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+    },
     {
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
       "source": "The Hacker News",
@@ -8,6 +16,14 @@
       "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to...",
       "date": "2026-12-31",
       "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+    },
+    {
+      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+      "source": "Microsoft Security Blog",
+      "severity": "Info",
+      "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics...",
+      "date": "2026-12-31",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
     },
     {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -32,22 +48,6 @@
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to...",
       "date": "2026-12-31",
       "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
-    },
-    {
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-      "source": "The Hacker News",
-      "severity": "Medium",
-      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech...",
-      "date": "2026-12-31",
-      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "source": "CISA Advisories",
-      "severity": "High",
-      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA...",
-      "date": "2026-12-31",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
     }
   ]
 }
