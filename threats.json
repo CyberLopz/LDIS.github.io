@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2027-01-01 19:20 UTC",
+  "lastUpdated": "2027-01-02 04:31 UTC",
   "items": [
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "source": "The Hacker News",
+      "severity": "High",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from...",
+      "date": "2027-01-02",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+    },
     {
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
       "source": "The Hacker News",
@@ -40,14 +48,6 @@
       "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a...",
       "date": "2027-01-01",
       "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
-    },
-    {
-      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-      "source": "The Hacker News",
-      "severity": "High",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The...",
-      "date": "2027-01-01",
-      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
     }
   ]
 }
